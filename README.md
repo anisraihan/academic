@@ -1,12 +1,5 @@
-# Anis Raihan — Academic Website
+# Academic website redesign preview
 
-This folder contains the website files for GitHub Pages.
+A clean rebuild of the full one-page site, with the approved visual direction carried through Home, CV, Research, Publications, SciComm, Outreach, and Insights. It preserves all public content from the workbook, the Google Sheets publishing integration, the CV download, the Substack feed, and the supplied portrait. The updated database copy adds a `description` field to Publications and a `Home` sheet for homepage About Me, Research Focus, and wellbeing content. Records marked unpublished remain in the workbook and are not shown publicly.
 
-## Publish with GitHub Pages
-1. Create or open your GitHub repository.
-2. Upload the contents of this folder (including `index.html`, `assets/`, and `AnisRaihan_CV.pdf` if included) to the repository root.
-3. In the repository, open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select the `main` branch and `/ (root)`, then save.
-
-The site uses a relative image path (`assets/raihan-portrait.jpg`) so it works when published from the repository root.
+Open `index.html` locally. The page reads homepage values from an optional `home` array in the database response. The connected Apps Script must include the new Home sheet in that response for live edits to appear. This review copy has not been published to GitHub Pages.
