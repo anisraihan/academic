@@ -14,7 +14,7 @@ main{width:min(var(--max),calc(100% - 56px));margin:0 auto}section{padding:52px 
 @media(max-width:850px){.shell,main{width:calc(100% - 40px)}.nav{align-items:flex-start;flex-direction:column;gap:10px;padding:12px 0}.nav nav{width:100%;gap:17px;overflow-x:auto;white-space:nowrap}.nav nav a{flex:none}.hero{grid-template-columns:1fr minmax(240px,.78fr);gap:24px}.research-grid,.comm-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.home-scicomm{grid-template-columns:1fr 1fr}}
 @media(max-width:620px){.shell,main{width:calc(100% - 36px)}section{padding:36px 0}.home-section{padding-top:20px}.hero{grid-template-columns:1fr;gap:14px;padding-bottom:23px}.hero h1{font-size:clamp(37px,10vw,48px)}.portrait-frame{height:min(86vw,380px)}.intro-band{flex-direction:column;gap:5px}.section-heading{align-items:flex-start;flex-direction:column;gap:10px}.research-grid,.comm-grid,.presentation-list,.outreach-database-content,.blog-grid,.home-scicomm{grid-template-columns:1fr}.approach-panel{grid-template-columns:1fr;gap:14px;padding:22px 18px}.dimensions{grid-template-columns:repeat(2,1fr)}.project-head{flex-direction:column;gap:8px}.project-status{align-self:flex-start}.entry{grid-template-columns:1fr;gap:4px;padding:15px}.project,.publication,.presentation-entry,.outreach-card{padding:17px}#science-communication{padding:25px 18px}.footer{align-items:flex-start;flex-direction:column}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media print{body.print-cv header,body.print-cv .footer{display:none!important}body.print-cv main{width:100%;max-width:none;margin:0;padding:0!important}body.print-cv main>section:not(#cv):not(#research):not(#publications):not(#outreach){display:none!important}body.print-cv #cv,body.print-cv #research,body.print-cv #publications,body.print-cv #outreach{display:block!important;padding:22px 0!important;border:0!important}body.print-cv #research,body.print-cv #publications,body.print-cv #outreach{break-before:page}body.print-cv .cv-download-wrap{display:none!important}body.print-cv .print-cv-header{display:block!important;margin:0 0 22px;padding:0 0 14px;border-bottom:1px solid #aaa}body.print-cv .print-cv-header h1{font-size:26px!important;color:#222!important}body.print-cv .print-cv-header p{margin:5px 0 0!important;font-size:11px!important;color:#444!important}body.print-cv .project,body.print-cv .publication,body.print-cv .presentation-entry,body.print-cv .outreach-card,body.print-cv .entry{break-inside:avoid;box-shadow:none!important}}
+@media print{body.print-cv header,body.print-cv .footer{display:none!important}body.print-cv main{width:100%;max-width:none;margin:0;padding:0!important}body.print-cv main>section:not(#cv):not(#research):not(#publications){display:none!important}body.print-cv #cv,body.print-cv #research,body.print-cv #publications{display:block!important;padding:22px 0!important;border:0!important}body.print-cv #research,body.print-cv #publications{break-before:page}body.print-cv .cv-download-wrap{display:none!important}body.print-cv .print-cv-header{display:block!important;margin:0 0 22px;padding:0 0 14px;border-bottom:1px solid #aaa}body.print-cv .print-cv-header h1{font-size:26px!important;color:#222!important}body.print-cv .print-cv-header p{margin:5px 0 0!important;font-size:11px!important;color:#444!important}body.print-cv .project,body.print-cv .publication,body.print-cv .presentation-entry,body.print-cv .outreach-card,body.print-cv .entry{break-inside:avoid;box-shadow:none!important}}
 </style><style id="user-adjustments">
 :root{--milk:#79583d;--soft:#f7f7f6;--line:#e7e3df}
 body,main{background:#fff!important;color:#171615!important}
@@ -142,8 +142,24 @@ main p:not(.eyebrow):not(.project-meta):not(.citation):not(.hero-note):not(.blog
 .project h4{text-transform:none!important;letter-spacing:.02em!important}
 .hero h1 .name-line{font-size:calc(.57em + 5.5px)!important;font-weight:700!important;margin-top:12px!important}
 .hero-copy .lead{margin-top:13px!important}.hero-copy>p:not(.eyebrow){margin-bottom:12px!important}.home-actions{margin-top:20px!important}.hero{padding-bottom:20px!important}.home-focus{padding-top:20px!important}.entry-title{font-size:17px!important}.entry-meta{font-size:14px!important}
+@media(max-width:620px){
+ #home .hero{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:18px!important;padding-bottom:18px!important}
+ #home .hero-copy{width:100%!important;max-width:none!important}
+ #home .hero h1{font-size:clamp(34px,8.8vw,40px)!important;line-height:1.08!important}
+ #home .portrait-frame{width:min(72vw,280px)!important;height:auto!important;aspect-ratio:4/5;align-self:center!important;justify-self:center!important;margin:0 auto!important}
+ #home .portrait-frame img{width:100%;height:100%;object-fit:contain!important;object-position:center bottom!important}
+ #home .home-actions{flex-wrap:wrap;gap:15px!important;margin-top:16px!important}
+ .cv-outreach .outreach-database-content{grid-template-columns:1fr!important}
+}
+.cv-outreach{margin-top:48px}
+.cv-outreach .outreach-database-content{display:block!important;grid-template-columns:1fr!important}
+.cv-outreach .entry{margin:0!important;padding:7px 0!important;border:0!important;border-bottom:1px solid var(--line)!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.cv-outreach .entry:last-child{border-bottom:0!important}
+.cv-outreach .outreach-org-line{line-height:1.45}
+.cv-outreach .outreach-description{margin-top:3px}
+@media(min-width:621px){#home .hero{grid-template-columns:minmax(0,1.12fr) minmax(240px,.68fr)!important}#home .hero-copy{max-width:760px!important}#home .hero-copy .lead{font-size:18px!important;line-height:1.65!important}#home .hero-copy>p:not(.eyebrow){font-size:17px!important;line-height:1.65!important}}
 </style></head>
-<body><a class="skip-link" href="#main">Skip to content</a><header><div class="shell nav"><div class="brand-lockup"><a class="brand" href="#home">Anis Raihan Dzeidee Schaff, PhD</a><span class="brand-subtitle">Psychology Researcher &amp; Educator</span></div><nav role="tablist" aria-label="Main sections"><a role="tab" id="tab-home" href="#home" aria-controls="home" aria-selected="true" tabindex="0">Home</a><a role="tab" id="tab-cv" href="#cv" aria-controls="cv" aria-selected="false" tabindex="-1">CV</a><a role="tab" id="tab-research" href="#research" aria-controls="research" aria-selected="false" tabindex="-1">Research</a><a role="tab" id="tab-publications" href="#publications" aria-controls="publications" aria-selected="false" tabindex="-1">Publications</a><a role="tab" id="tab-outreach" href="#outreach" aria-controls="outreach" aria-selected="false" tabindex="-1">Outreach</a><a role="tab" id="tab-science-communication" href="#science-communication" aria-controls="science-communication" aria-selected="false" tabindex="-1">SciComm</a><a role="tab" id="tab-insights" href="#insights" aria-controls="insights" aria-selected="false" tabindex="-1">Insights</a></nav></div></header>
+<body><a class="skip-link" href="#main">Skip to content</a><header><div class="shell nav"><div class="brand-lockup"><a class="brand" href="#home">Anis Raihan Dzeidee Schaff, PhD</a><span class="brand-subtitle">Psychology Researcher &amp; Educator</span></div><nav role="tablist" aria-label="Main sections"><a role="tab" id="tab-home" href="#home" aria-controls="home" aria-selected="true" tabindex="0">Home</a><a role="tab" id="tab-cv" href="#cv" aria-controls="cv" aria-selected="false" tabindex="-1">CV</a><a role="tab" id="tab-research" href="#research" aria-controls="research" aria-selected="false" tabindex="-1">Research</a><a role="tab" id="tab-publications" href="#publications" aria-controls="publications" aria-selected="false" tabindex="-1">Publications</a><a role="tab" id="tab-science-communication" href="#science-communication" aria-controls="science-communication" aria-selected="false" tabindex="-1">SciComm</a><a role="tab" id="tab-insights" href="#insights" aria-controls="insights" aria-selected="false" tabindex="-1">Insights</a></nav></div></header>
 <main id="main"><section id="home" role="tabpanel" aria-labelledby="tab-home" tabindex="0" aria-hidden="false" class="home-section active">
   <div class="hero">
     <div class="hero-copy">
@@ -164,7 +180,7 @@ main p:not(.eyebrow):not(.project-meta):not(.citation):not(.hero-note):not(.blog
     </div>
   </div>
   <div class="approach-panel"><div><p class="eyebrow">How I think about wellbeing</p><h2 data-home-field="wellbeing_title">People are more than one part of the picture.</h2></div><div><p data-home-field="wellbeing_description">I am particularly interested in mental health across childhood, adolescence, and young adulthood through a <strong>biopsychosocial-spiritual perspective</strong>—recognising how biological, psychological, social, and spiritual dimensions intersect in development and wellbeing.</p><div class="dimensions"><span>Biological</span><span>Psychological</span><span>Social</span><span>Spiritual</span></div></div></div>
-  <div class="home-scicomm"><div><p class="eyebrow">Science communication</p><h2>Psychology in everyday life.</h2><p>Exploring how psychological science helps us understand ourselves, our relationships, and the contexts in which we grow.</p><a class="light-link" href="#science-communication">Explore SciComm ↗</a></div><div id="home-scicomm-links" class="scicomm-topics"><p class="scicomm-empty-state">New science communication materials will appear here as they are published.</p></div></div>
+  <div class="home-scicomm"><div><p class="eyebrow">Science communication</p><h2>From journal pages to everyday conversations.</h2><p>Exploring how psychological science helps us understand ourselves, our relationships, and the contexts in which we grow.</p><a class="light-link" href="#science-communication">Explore SciComm ↗</a></div><div id="home-scicomm-links" class="scicomm-topics"><p class="scicomm-empty-state">New science communication materials will appear here as they are published.</p></div></div>
 </section><section id="cv" role="tabpanel" aria-labelledby="tab-cv" tabindex="0" aria-hidden="true"><div class="print-cv-header" hidden><h1>Anis Raihan Dzeidee Schaff</h1><p>raihandzeidee@gmail.com</p></div><p class="eyebrow">Academic profile</p><div class="cv-title-row"><h2>Curriculum Vitae</h2><div class="cv-download-wrap"><button type="button" class="cv-download" id="download-cv">Download CV</button></div></div>
 <div class="cv-database-content">
 <h3 class="cv-group-heading">Education</h3>
@@ -223,6 +239,20 @@ main p:not(.eyebrow):not(.project-meta):not(.citation):not(.hero-note):not(.blog
   <article class="entry"><div class="entry-meta">2023</div><div><div class="entry-title">Journal of Cognitive Sciences and Human Development</div></div></article>
   </div><div class="cv-compact-groups"><h3 class="cv-group-heading">Intellectual property</h3>
   <article class="entry"><div class="entry-meta">2023</div><div><div class="entry-title">Digital-Assisted Parenting Intervention (DaPI)</div><div class="entry-detail">Copyright/Literary Work · Notification No: CRLY2023W02011</div></div></article></div>
+</div>
+<div id="outreach" class="cv-compact-groups cv-outreach"><h3 class="cv-group-heading">Outreach</h3>
+<div class="outreach-database-content">
+<article class="entry outreach-entry"><div class="entry-meta">2024</div><div class="outreach-entry-body"><div class="entry-title">Psychological First Aid for School Counsellors</div><div class="entry-detail outreach-org-line"><strong>Kulliyyah of Nursing, International Islamic University Malaysia</strong> (Kuantan &amp; Kuala Lumpur)</div><div class="entry-detail outreach-description">Served as emcee for the national PFA capacity-building initiative training school counsellors in rapid crisis response.</div></div></article>
+  <article class="entry outreach-entry"><div class="entry-meta">2023</div><div class="outreach-entry-body"><div class="entry-title">Mental Health Literacy Programme</div><div class="entry-detail outreach-org-line"><strong>Kulliyyah of Nursing, International Islamic University Malaysia</strong> (Kuantan &amp; Kuala Lumpur)</div><div class="entry-detail outreach-description">Facilitated and hosted the mental health literacy awareness event for nursing and health science students.</div></div></article>
+  <article class="entry outreach-entry"><div class="entry-meta">2021</div><div class="outreach-entry-body"><div class="entry-title">DaPI: Kesihatan Mental Awal Remaja webinar</div><div class="entry-detail outreach-org-line"><strong>Universiti Putra Malaysia</strong> (Online)</div><div class="entry-detail outreach-description">Led a public webinar bridging parenting science and youth mental health awareness.</div></div></article>
+  <article class="entry outreach-entry"><div class="entry-meta">2021</div><div class="outreach-entry-body"><div class="entry-title">Comprehensive Sexuality Education</div><div class="entry-detail outreach-org-line"><strong>SPOT Community Project</strong> (Online)</div><div class="entry-detail outreach-description">Delivered interactive workshops empowering educators and caregivers to teach body safety, boundaries, and health education to adolescents with intellectual disabilities.</div></div></article>
+  <article class="entry outreach-entry"><div class="entry-meta">2019–2020</div><div class="outreach-entry-body"><div class="entry-title">Malaysian Brain Bee Challenge Grand Final</div><div class="entry-detail outreach-org-line"><strong>Universiti Sains Malaysia</strong> (Kota Bharu)</div><div class="entry-detail outreach-description">Supported competition logistics and quiz facilitation for the national high school neuroscience competition.</div></div></article>
+  <article class="entry outreach-entry"><div class="entry-meta">2020</div><div class="outreach-entry-body"><div class="entry-title">Community Outreach Programme (Addiction)</div><div class="entry-detail outreach-org-line"><strong>Cure and Care Rehabilitation Centre, Kota Bharu &#183; Universiti Sains Malaysia</strong> (Kota Bharu)</div><div class="entry-detail outreach-description">Facilitated community outreach and psychoeducation activities supporting addiction rehabilitation.</div></div></article>
+  <article class="entry outreach-entry"><div class="entry-meta">2017</div><div class="outreach-entry-body"><div class="entry-title">Pahang’s World Scarf Day (Special Education)</div><div class="entry-detail outreach-org-line"><strong>Community Partners</strong> (Kuantan)</div></div></article>
+  <article class="entry outreach-entry"><div class="entry-meta">2017</div><div class="outreach-entry-body"><div class="entry-title">Hospital Sentosa Community Outreach</div><div class="entry-detail outreach-org-line"><strong>UNIMAS</strong> (Kuching)</div></div></article>
+  <article class="entry outreach-entry"><div class="entry-meta">2017</div><div class="outreach-entry-body"><div class="entry-title">Youth Inspirational Carnival</div><div class="entry-detail outreach-org-line"><strong>UNIMAS</strong> (Kuching)</div></div></article>
+  <article class="entry outreach-entry"><div class="entry-meta">2016</div><div class="outreach-entry-body"><div class="entry-title">Sains Kognitif Camp</div><div class="entry-detail outreach-org-line"><strong>UNIMAS</strong> (Kuching)</div></div></article>
+</div>
 </div>
 </section><section id="research" role="tabpanel" aria-labelledby="tab-research" tabindex="0" aria-hidden="true"><p class="eyebrow">Selected projects</p><h2>Research</h2>
 <div class="research-database-content">
@@ -312,69 +342,6 @@ main p:not(.eyebrow):not(.project-meta):not(.citation):not(.hero-note):not(.blog
   <div class="comm-grid">
     <p class="scicomm-empty-state">New science communication materials will appear here as they are published.</p>
   </div>
-</section><section id="outreach" role="tabpanel" aria-labelledby="tab-outreach" tabindex="0" aria-hidden="true"><p class="eyebrow">Community and public engagement</p><h2>Outreach</h2>
-<div class="outreach-database-content">
-<article class="project outreach-card">
-    <div class="project-head"><h3>Psychological First Aid for School Counsellors</h3><span class="project-status">2024 · Emcee</span></div>
-    <p class="outreach-organisation"><strong>Kulliyyah of Nursing, International Islamic University Malaysia</strong></p>
-    <p class="outreach-description">Served as emcee for the national PFA capacity-building initiative training school counsellors in rapid crisis response.</p>
-    <p class="outreach-location">Kuantan &amp; Kuala Lumpur</p>
-  </article>
-  <article class="project outreach-card">
-    <div class="project-head"><h3>Mental Health Literacy Programme</h3><span class="project-status">2023 · Emcee</span></div>
-    <p class="outreach-organisation"><strong>Kulliyyah of Nursing, International Islamic University Malaysia</strong></p>
-    <p class="outreach-description">Facilitated and hosted the mental health literacy awareness event for nursing and health science students.</p>
-    <p class="outreach-location">Kuantan &amp; Kuala Lumpur</p>
-  </article>
-  <article class="project outreach-card">
-    <div class="project-head"><h3>DaPI: Kesihatan Mental Awal Remaja webinar</h3><span class="project-status">2021 · Moderator</span></div>
-    <p class="outreach-organisation"><strong>Universiti Putra Malaysia</strong></p>
-    <p class="outreach-description">Led a public webinar bridging parenting science and youth mental health awareness.</p>
-    <p class="outreach-location">Online</p>
-  </article>
-  <article class="project outreach-card">
-    <div class="project-head"><h3>Comprehensive Sexuality Education</h3><span class="project-status">2021 · Trainer &amp; Facilitator</span></div>
-    <p class="outreach-organisation"><strong>SPOT Community Project</strong></p>
-    <p class="outreach-description">Delivered interactive workshops empowering educators and caregivers to teach body safety, boundaries, and health education to adolescents with intellectual disabilities.</p>
-    <p class="outreach-location">Online</p>
-  </article>
-  <article class="project outreach-card">
-    <div class="project-head"><h3>Malaysian Brain Bee Challenge Grand Final</h3><span class="project-status">2019–2020 · Facilitator</span></div>
-    <p class="outreach-organisation"><strong>Universiti Sains Malaysia</strong></p>
-    <p class="outreach-description">Supported competition logistics and quiz facilitation for the national high school neuroscience competition.</p>
-    <p class="outreach-location">Kota Bharu</p>
-  </article>
-  <article class="project outreach-card">
-    <div class="project-head"><h3>Community Outreach Programme (Addiction)</h3><span class="project-status">2020 · Facilitator</span></div>
-    <p class="outreach-organisation"><strong>Cure and Care Rehabilitation Centre, Kota Bharu · Universiti Sains Malaysia</strong></p>
-    <p class="outreach-description">Facilitated community outreach and psychoeducation activities supporting addiction rehabilitation.</p>
-    <p class="outreach-location">Kota Bharu</p>
-  </article>
-  <article class="project outreach-card">
-    <p class="outreach-category">Community and Student Activities</p>
-    <div class="project-head"><h3>Pahang’s World Scarf Day (Special Education)</h3><span class="project-status">2017 · Volunteer &amp; Committee Member</span></div>
-    <p class="outreach-organisation"><strong>Community Partners</strong></p>
-    <p class="outreach-location">Kuantan</p>
-  </article>
-  <article class="project outreach-card">
-    <p class="outreach-category">Community and Student Activities</p>
-    <div class="project-head"><h3>Hospital Sentosa Community Outreach</h3><span class="project-status">2017 · Volunteer</span></div>
-    <p class="outreach-organisation"><strong>UNIMAS</strong></p>
-    <p class="outreach-location">Kuching</p>
-  </article>
-  <article class="project outreach-card">
-    <p class="outreach-category">Community and Student Activities</p>
-    <div class="project-head"><h3>Youth Inspirational Carnival</h3><span class="project-status">2017 · Volunteer &amp; Committee Member</span></div>
-    <p class="outreach-organisation"><strong>UNIMAS</strong></p>
-    <p class="outreach-location">Kuching</p>
-  </article>
-  <article class="project outreach-card">
-    <p class="outreach-category">Community and Student Activities</p>
-    <div class="project-head"><h3>Sains Kognitif Camp</h3><span class="project-status">2016 · Volunteer &amp; Committee Member</span></div>
-    <p class="outreach-organisation"><strong>UNIMAS</strong></p>
-    <p class="outreach-location">Kuching</p>
-  </article>
-</div>
 </section><section id="insights" role="tabpanel" aria-labelledby="tab-insights" tabindex="0" aria-hidden="true">
    <p class="eyebrow">Rambles &amp; Reflections</p>
    <h2>Insights</h2>
@@ -486,7 +453,7 @@ main p:not(.eyebrow):not(.project-meta):not(.citation):not(.hero-note):not(.blog
     let sibling = anchor.nextElementSibling;
     while (sibling) {
       const next = sibling.nextElementSibling;
-      sibling.remove();
+      if (sibling.id !== "outreach") sibling.remove();
       sibling = next;
     }
     anchor.insertAdjacentElement("afterend", content);
@@ -893,43 +860,35 @@ main p:not(.eyebrow):not(.project-meta):not(.citation):not(.hero-note):not(.blog
 
   function renderOutreach(records) {
     const section = document.getElementById("outreach");
-    const intro = section.querySelector(".section-intro");
-    const heading = section.querySelector("h2");
+    const heading = section.querySelector(".cv-group-heading");
     if (!heading) throw new Error("Outreach heading not found.");
 
     const container = make("div", "outreach-database-content");
-
     records.forEach(item => {
-      const card = make("article", "project outreach-card");
-      const head = make("div", "project-head outreach-card-head");
+      const entry = make("article", "entry outreach-entry");
+      const period = make("div", "entry-meta", item.period || "");
+      const body = make("div", "outreach-entry-body");
       const communityActivities = String(item.activity || "").trim().toLowerCase() === "community and student activities";
-      const title = make("h3", "outreach-title", communityActivities ? (item.description || item.activity) : (item.activity || "Community activity"));
-      if (communityActivities) card.appendChild(make("p", "outreach-category", item.activity));
-      const meta = make("div", "outreach-meta");
-      if (item.period) meta.appendChild(make("span", "outreach-period", item.period));
-      if (item.role) meta.appendChild(make("span", "outreach-role", item.role));
+      body.appendChild(make("div", "entry-title", communityActivities ? (item.description || item.activity) : (item.activity || "Community activity")));
 
-      head.appendChild(title);
-      if (meta.childNodes.length) head.appendChild(meta);
-      card.appendChild(head);
-
-      const details = make("div", "outreach-details");
-      const orgRow = make("div", "outreach-org-row");
-      if (item.organisation) orgRow.appendChild(make("p", "outreach-organisation", item.organisation));
-      if (item.location) orgRow.appendChild(make("p", "outreach-location", item.location));
-      if (orgRow.childNodes.length) details.appendChild(orgRow);
-      if (item.description && !communityActivities) details.appendChild(make("p", "outreach-description", item.description));
-      if (details.childNodes.length) card.appendChild(details);
-      container.appendChild(card);
+      if (item.organisation || item.location) {
+        const orgLine = make("div", "entry-detail outreach-org-line");
+        if (item.organisation) orgLine.appendChild(make("strong", "", item.organisation));
+        if (item.location) orgLine.appendChild(document.createTextNode((item.organisation ? " " : "") + "(" + item.location + ")"));
+        body.appendChild(orgLine);
+      }
+      if (item.description && !communityActivities) body.appendChild(make("div", "entry-detail outreach-description", item.description));
+      entry.append(period, body);
+      container.appendChild(entry);
     });
 
-    let sibling = (intro || heading).nextElementSibling;
+    let sibling = heading.nextElementSibling;
     while (sibling) {
       const next = sibling.nextElementSibling;
       sibling.remove();
       sibling = next;
     }
-    (intro || heading).insertAdjacentElement("afterend", container);
+    heading.insertAdjacentElement("afterend", container);
   }
 
   function renderHome(records) {
